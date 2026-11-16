@@ -1,5 +1,6 @@
 plugins {
     id("com.android.application")
+    id("com.android.legacy-kapt")
 }
 
 android {
@@ -27,6 +28,9 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
+    }
+    buildFeatures {
+        dataBinding = true
     }
 }
 
