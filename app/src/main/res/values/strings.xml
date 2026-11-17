@@ -1,5 +1,10 @@
 <resources>
     <string name="app_name">test</string>
-    <string name="euro" translatable="false">Euro</string>
-    <string name="dollar" translatable="false">Dollar</string>
+    <string name="Euro" translatable="false">Euro</string>
+    <string name="Dollar" translatable="false">Dollar</string>
+    <string name="Yen" translatable="false">Yen</string>
+    <string name="EuroDollar" translatable="false">Euro-Dollar
+    </string>
+    <string name="EuroYen" translatable="false">Euro-Yen</string>
+    <string name="DollarYen" translatable="false">Dollar-Yen</string>
 </resources>
